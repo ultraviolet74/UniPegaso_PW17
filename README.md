@@ -10,8 +10,8 @@ ProjectWork_UniPegaso_L31/
 
 ```
 ├── css/
-│   └── style.css               # Foglio di stile CSS3 locale
-├── img/                        # Asset grafici e fotografici
+│   └── style.css                                                                          # Foglio di stile CSS3 locale
+├── img/                                                                                   # Asset grafici e fotografici
 │   ├── ambiente.png
 │   ├── business.png
 │   ├── Comunita-MI.png
@@ -47,8 +47,8 @@ ProjectWork_UniPegaso_L31/
 │   ├── sociale.png
 │   ├── stakeholder.png
 │   └── we-support.png
-├── index.html                  # Pagina principale ESG e Sostenibilità
-├── pdf/                        # Documenti del Centro Download ESG (8 pubblicazioni)
+├── index.html                                                                          # Pagina principale ESG e Sostenibilità
+├── pdf/                                                                                # Documenti del Centro Download ESG (8 pubblicazioni)
 │   ├── Bilancio-di-Sostenibilita_MIGroup2022-1-1.pdf
 │   ├── Bilancio-Sostenibilita-2023_Gruppo-Minerali-Industriali_compressed-1.pdf
 │   ├── Bilancio-sostenibilita-Minerali-Industriali-2020-1.pdf
