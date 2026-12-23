@@ -5,7 +5,9 @@ Pagina web statica dedicata alla presentazione del Report di Sostenibilità di M
 
 Autore: Giancarlo Meo
 <br>
-Corso: Laurea Triennale in Informatica per le aziende digitali L-31 Istituto: Università Telematica Pegaso Anno: 2027
+Corso: Laurea Triennale in Informatica per le aziende digitali L-31 
+<br>
+Istituto: Università Telematica Pegaso Anno: 2027
 <br>
 <h2>Struttura dei files</h2>
 ProjectWork_UniPegaso_L31/
