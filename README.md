@@ -62,5 +62,13 @@ ProjectWork_UniPegaso_L31/
 │   ├── Piano-Sostenibilita-ITA-1.pdf
 │   └── Report-Sostenibilita-2021-Minerali-Industriali-1.pdf
 └── script/
-    └── script.js             # Logica JS (filtri SDGs, riconoscimenti, download, menu mobile)
+    └── script.js            # Logica JS (filtri SDGs, riconoscimenti, download, menu mobile)
     
+```
+<br>
+<h2>Crediti</h2>
+Immagini e contenuti storici tratti dal materiale pubblico di Minerali Industriali s.r.l e utilizzati a scopo esclusivamente didattico.
+
+
+
+
