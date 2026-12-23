@@ -1,21 +1,14 @@
-/* Sheet style CSS2 & CSS3 - MINERALI INDUSTRIALI ESG */
+/* Sheet style CSS3 - MINERALI INDUSTRIALI ESG */
 
 :root {
-  --brand-dark: #023b30;
-  --brand-primary: #046753;
-  --brand-teal: #026a5b;
-  --brand-lime: #60ac30;
-  --brand-mint: #8ac267;
-  --brand-gold: #d4bf95;
   --surface-light: #f6f8f7;
   --glass-bg: rgba(255, 255, 255, 0.85);
   --glass-border: rgba(4, 103, 83, 0.12);
 }
 
 body {
-  font-family: 'Inter', sans-serif;
   color: #0f172a;
-  background-color: #ffffff;
+  background-color: #efefef;
   overflow-x: hidden;
 }
 
@@ -55,11 +48,12 @@ h1, h2, h3, h4, .font-display {
 }
 
 .pillars-section {
-  background-image: linear-gradient(180deg, rgba(2, 43, 35, 0.93) 0%, rgba(4, 78, 63, 0.90) 100%),
-                    url('../img/sfondo-impegno.jpg');
+  background-color: #ffffff;
+  background-image: url('../img/sfondo-impegno.jpg');
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
 }
 
 @media (max-width: 768px) {
