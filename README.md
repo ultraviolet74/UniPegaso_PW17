@@ -57,3 +57,25 @@ ProjectWork_UniPegaso_L31/
 │   └── Report-Sostenibilita-2021-Minerali-Industriali-1.pdf
 └── script/
     └── script.js               # Logica JS (filtri SDGs, riconoscimenti, download, menu mobile)
+
+
+
+
+    .
+├── mutti.html                         pagina unica, struttura e contenuti
+├── style.css                          foglio di stile completo
+├── script.js                          logica dello slider cronologico
+├── MUTTI_REPORT_2025_COMPLETO.pdf     report scaricabile dalla pagina
+└── img/                               tutte le immagini della pagina
+    ├── mutti-logo.png
+    ├── PomiDoro_05_0.jpg
+    ├── mutti_1927.jpg
+    ├── history-1971.webp
+    ├── Pomodorino-Doro.jpg
+    ├── mutti_campo_img.webp
+    ├── mutti_ode.jpeg
+    ├── MUTTI_per_chisiamo.jpg
+    ├── Mutti_Chi_Siamo.webp
+    ├── Sociale_Mutti.jpg
+    ├── Mutti_mano.jpg
+    └── mutti_trattore.jpg
