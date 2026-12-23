@@ -5,11 +5,9 @@ Pagina web statica dedicata alla presentazione del Report di Sostenibilità di M
 
 Autore: Giancarlo Meo Corso: Laurea Triennale in Informatica per le aziende digitali L-31 Istituto: Università Telematica Pegaso Anno: 2027
 <br>
-<h2>Struttura dei file</h2>
+<h2>Struttura dei files</h2>
 ProjectWork_UniPegaso_L31/
 ``` 
-
-text 
 
 ```
 ├── css/
