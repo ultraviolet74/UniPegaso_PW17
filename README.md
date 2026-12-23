@@ -5,9 +5,9 @@ Pagina web dedicata alla presentazione del Report di Sostenibilità di Minerali 
 
 Autore: Giancarlo Meo
 <br>
-<bold><italic>Corso: Laurea Triennale in Informatica per le aziende digitali L-31 
+<bold><italic>Corso:</bold></italic> Laurea Triennale in Informatica per le aziende digitali L-31 
 <br>
-Istituto: Università Telematica Pegaso Anno: 2027</bold></italic>
+Istituto: Università Telematica Pegaso Anno: 2027
 <br>
 <h2>Struttura dei files</h2>
 ProjectWork_UniPegaso_L31/
