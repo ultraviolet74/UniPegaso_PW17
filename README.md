@@ -7,7 +7,9 @@ Autore: Giancarlo Meo Corso: Laurea Triennale in Informatica per le aziende digi
 <br>
 <h2>Struttura dei file</h2>
 ProjectWork_UniPegaso_L31/
-``` text ```
+``` 
+text 
+```
 ├── css/
 │   └── style.css               # Foglio di stile CSS3 locale
 ├── img/                        # Asset grafici e fotografici
