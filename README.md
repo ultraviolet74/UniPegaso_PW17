@@ -6,3 +6,54 @@ Pagina web statica dedicata alla presentazione del Report di Sostenibilità di M
 Autore: Giancarlo Meo Corso: Laurea Triennale in Informatica per le aziende digitali L-31 Istituto: Università Telematica Pegaso Anno: 2027
 <br>
 <h2>Struttura dei file</h2>
+ProjectWork_UniPegaso_L31/
+├── css/
+│   └── style.css               # Foglio di stile CSS3 locale
+├── img/                        # Asset grafici e fotografici
+│   ├── ambiente.png
+│   ├── business.png
+│   ├── Comunita-MI.png
+│   ├── decoration.png
+│   ├── favicon.ico
+│   ├── formazione.png
+│   ├── icon-carta.jpg
+│   ├── icon-consumi.jpg
+│   ├── icon-mission.jpg
+│   ├── icon-plastica.jpg
+│   ├── icon-purpose.png
+│   ├── icon-sprechi.jpg
+│   ├── icon-vision.png
+│   ├── identificazione-rischio.png
+│   ├── img-support-mobile.jpg
+│   ├── logo_senza_naming.png
+│   ├── Logo-TEAM-ESG-definitivo.jpg
+│   ├── MINERALI-INDUSTRIALI-SRL-GROUP_EV_Recognition-150x150.png
+│   ├── misurazione.png
+│   ├── persone.png
+│   ├── policy.png
+│   ├── SDG-icon-IT-RGB-07.png
+│   ├── SDG-icon-IT-RGB-08.png
+│   ├── SDG-icon-IT-RGB-09.png
+│   ├── SDG-icon-IT-RGB-10.png
+│   ├── SDG-icon-IT-RGB-12.png
+│   ├── SDG-icon-IT-RGB-13.png
+│   ├── Sdg-15.jpg
+│   ├── SDG-icon-IT-RGB-16.png
+│   ├── sfondo-documenti.jpg
+│   ├── sfondo-impegno.jpg
+│   ├── sfondo-timeline.jpg
+│   ├── sociale.png
+│   ├── stakeholder.png
+│   └── we-support.png
+├── index.html                  # Pagina principale ESG e Sostenibilità
+├── pdf/                        # Documenti del Centro Download ESG (8 pubblicazioni)
+│   ├── Bilancio-di-Sostenibilita_MIGroup2022-1-1.pdf
+│   ├── Bilancio-Sostenibilita-2023_Gruppo-Minerali-Industriali_compressed-1.pdf
+│   ├── Bilancio-sostenibilita-Minerali-Industriali-2020-1.pdf
+│   ├── Minerali-Industriali-group_Bilancio-Sostenibilita-2025_ITA.pdf
+│   ├── Minerali-Industriali_Bilancio-Sostenibilita-2024.pdf
+│   ├── Piano-Sostenibilita-26-27_ITA.pdf
+│   ├── Piano-Sostenibilita-ITA-1.pdf
+│   └── Report-Sostenibilita-2021-Minerali-Industriali-1.pdf
+└── script/
+    └── script.js               # Logica JS (filtri SDGs, riconoscimenti, download, menu mobile)
