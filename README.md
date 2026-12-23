@@ -81,7 +81,7 @@ ProjectWork_UniPegaso_L31/
 
 ```
 
-<h2>Crediti</h2>h2>
-*"Immagini e contenuti storici sono tratti dal materiale pubblico di Minerali Industriali S.r.l. e utilizzati a scopo esclusivamente didattico."*
+<h2>Crediti</h2>
+*"Immagini e contenuti storici sono tratti dal materiale pubblico di Minerali Industriali S.r.l. e utilizzati a scopo esclusivamente didattico."**
 
 
