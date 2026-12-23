@@ -3,7 +3,8 @@ Project work finale per il conseguimento della Laurea Triennale in Informatica p
 
 Pagina web statica dedicata alla presentazione del Report di Sostenibilità di Mutti S.p.A. Progetto realizzato in HTML5, CSS3 e JavaScript.
 
-Autore: Giancarlo Meo 
+Autore: Giancarlo Meo
+<br>
 Corso: Laurea Triennale in Informatica per le aziende digitali L-31 Istituto: Università Telematica Pegaso Anno: 2027
 <br>
 <h2>Struttura dei files</h2>
