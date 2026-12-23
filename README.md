@@ -7,7 +7,6 @@ Autore: Giancarlo Meo Corso: Laurea Triennale in Informatica per le aziende digi
 <br>
 <h2>Struttura dei files</h2>
 ProjectWork_UniPegaso_L31/
-``` 
 
 ```
 ├── css/
