@@ -7,7 +7,7 @@ Autore: Giancarlo Meo Corso: Laurea Triennale in Informatica per le aziende digi
 <br>
 <h2>Struttura dei file</h2>
 ProjectWork_UniPegaso_L31/
-```
+``` text ```
 ├── css/
 │   └── style.css               # Foglio di stile CSS3 locale
 ├── img/                        # Asset grafici e fotografici
@@ -57,5 +57,5 @@ ProjectWork_UniPegaso_L31/
 │   ├── Piano-Sostenibilita-ITA-1.pdf
 │   └── Report-Sostenibilita-2021-Minerali-Industriali-1.pdf
 └── script/
-    └── script.js               # Logica JS (filtri SDGs, riconoscimenti, download, menu mobile) ```
+    └── script.js               # Logica JS (filtri SDGs, riconoscimenti, download, menu mobile)
     
