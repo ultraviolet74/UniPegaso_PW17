@@ -82,6 +82,7 @@ ProjectWork_UniPegaso_L31/
 ```
 
 <h2>Crediti</h2>
-*"Immagini e contenuti storici sono tratti dal materiale pubblico di Minerali Industriali S.r.l. e utilizzati a scopo esclusivamente didattico."**
+*"Sviluppo di una pagina web per il download dei report di sostenibilità di un’impresa del settore primario"*, applicata a **Minerali Industriali S.r.l.**
+*"Sviluppoagini e contenuti storici sono tratti dal materiale pubblico di Minerali Industriali S.r.l. e utilizzati a scopo esclusivamente didattico."**
 
 
