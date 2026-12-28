@@ -8,6 +8,13 @@
 Project work finale per il conseguimento della **Laurea Triennale in Informatica per le Aziende Digitali (L-31)** presso l'**Università Telematica Pegaso**.  
 Sviluppo e implementazione della traccia d'esame *"Sviluppo di una pagina web per il download dei report di sostenibilità di un’impresa del settore primario"*, applicata a **Minerali Industriali S.r.l.**
 
+Il presente Project Work illustra la progettazione e lo sviluppo di una pagina web statica dedicata alla comunicazione della sostenibilità di Minerali Industriali S.r.l., realtà novarese attiva nell’estrazione, nella lavorazione delle materie prime e nell’economia circolare. L’obiettivo è rendere immediatamente consultabili strategia, indicatori e documentazione ESG del gruppo, affiancando alla sintesi navigabile l’accesso diretto ai bilanci e ai piani in formato PDF.
+
+Realizzato interamente lato front-end con HTML5 semantico, CSS3 e JavaScript puro—e distribuito tramite GitHub Pages—il portale adotta un’architettura modulare e responsive priva di dipendenze pesanti. Il percorso guida l’utente attraverso l’identità aziendale, i cinque pilastri strategici, gli obiettivi SDGs, la scansione cronologica 2021–2024, i riconoscimenti EcoVadis e la struttura di governance (Team e Comitato ESG), fino al Centro Download Documenti ESG dotato di filtri dinamici e ricerca testuale.
+
+La parte conclusiva dell’elaborato documenta le verifiche di compatibilità tra browser e l’ispezione del layout con Chrome DevTools, analizzando infine i punti di forza del prototipo, i limiti legati alla gestione statica dei contenuti e le possibili evoluzioni verso soluzioni dinamiche e interattive.
+
+
 ## Informazioni accademiche
 
 | Campo | Dettaglio |
