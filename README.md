@@ -1,4 +1,4 @@
-# ProjectWork_UniPegaso_L31 — Comunicazione della sostenibilità: l’esperienza digitale applicata a Minerali Industriali
+# ProjectWork_UniPegaso_L31 — Comunicazione della sostenibilità: l’esperienza digitale applicata a Minerali Industriali s.r.l.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
