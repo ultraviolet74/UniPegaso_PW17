@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESG – Sviluppo Sostenibile | Minerali Industriali</title>
+  <meta name="description" content="Crediamo da sempre nella possibilità di convergenza tra gli interessi di una sana produttività mineraria e quelli di una seria tutela dell’ambiente.">
+  <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+
+<!-- Caricamento caratteri utilizzati nella pagina -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+<!-- CSS Tailwind v4 e configurazione del tema -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Inter", sans-serif;
+      --font-display: "Plus Jakarta Sans", sans-serif;
+
+      --color-brand-dark: #023b30;
+      --color-brand-primary: #046753;
+      --color-brand-teal: #026a5b;
+      --color-brand-lime: #60ac30;
+      --color-brand-mint: #8ac267;
+      --color-brand-gold: #d4bf95;
+      --color-brand-sand: #f5f7f6;
+    }
+  </style>
+
+<!-- Collegamento CSS3 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="antialiased selection:bg-brand-primary selection:text-white">
+
+<!-- Header e navigazione -->
+  <header id="site-header" class="glass-header fixed top-0 left-0 right-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="#" class="flex items-center gap-3 group" title="Minerali Industriali - Home">
+          <img src="img/logo_senza_naming.png" alt="Logo Minerali Industriali" class="h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+          <div class="hidden sm:block">
+            <span class="block font-display font-bold text-brand-dark text-base tracking-tight leading-none">MINERALI INDUSTRIALI</span>
+            <span class="block text-[11px] font-semibold uppercase tracking-widest text-brand-primary mt-1">ESG &amp; Sostenibilità</span>
+          </div>
+        </a>
+
+<!-- Navigazione "desktop" -->
+        <nav aria-label="Navigazione sezioni ESG" class="hidden lg:flex items-center gap-1 xl:gap-2">
+          <a href="#strategia" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-primary hover:bg-brand-primary/5 transition-colors">Strategia</a>
+          <a href="#pilastri" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-primary hover:bg-brand-primary/5 transition-colors">Pilastri</a>
+          <a href="#sdgs" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-primary hover:bg-brand-primary/5 transition-colors">SDGs</a>
+          <a href="#percorso" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-primary hover:bg-brand-primary/5 transition-colors">Percorso</a>
+          <a href="#riconoscimenti" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-primary hover:bg-brand-primary/5 transition-colors">Riconoscimenti</a>
+          <a href="#governance" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-primary hover:bg-brand-primary/5 transition-colors">Team &amp; Governance</a>
+          <a href="#documenti-esg" class="ml-1 px-4 py-2 rounded-full text-sm font-semibold bg-brand-primary text-white hover:bg-brand-dark transition-all shadow-sm hover:shadow">Report ESG</a>
+        </nav>
+
+<!-- Menù mobile -->
+        <div class="flex items-center lg:hidden">
+          <button id="mobile-menu-btn" type="button" aria-label="Apri menu di navigazione" aria-expanded="false" class="p-2.5 rounded-xl text-brand-dark hover:bg-brand-primary/10 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+<!-- Navigazione "smartphone" -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white/95 backdrop-blur-xl border-b border-slate-200 px-4 pt-2 pb-6 shadow-xl">
+      <nav class="flex flex-col space-y-1">
+        <a href="#strategia" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-brand-primary/10 hover:text-brand-primary">Strategia (Mission, Vision, Purpose)</a>
+        <a href="#pilastri" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-brand-primary/10 hover:text-brand-primary">I 5 Pilastri di Indirizzo</a>
+        <a href="#sdgs" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-brand-primary/10 hover:text-brand-primary">Sustainable Development Goals (Agenda 2030)</a>
+        <a href="#percorso" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-brand-primary/10 hover:text-brand-primary">Il nostro percorso (2021–2024)</a>
+        <a href="#riconoscimenti" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-brand-primary/10 hover:text-brand-primary">Riconoscimenti &amp; EcoVadis</a>
+        <a href="#governance" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-brand-primary/10 hover:text-brand-primary">Team ESG &amp; Comitato</a>
+        <a href="#documenti-esg" class="mobile-nav-link mt-2 px-4 py-3.5 rounded-xl text-base font-bold text-center bg-brand-primary text-white shadow-md">Centro Download Report ESG</a>
+      </nav>
+    </div>
+  </header>
+
+<!-- Sezione HERO -->
+  <main>
+    <section class="hero-section pt-32 pb-20 md:pt-44 md:pb-28 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-4xl mx-auto text-center">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-brand-mint text-xs sm:text-sm font-bold tracking-widest uppercase mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-mint animate-pulse"></span>
+            SOSTENIBILITÀ &amp; FUTURO
+          </div>
+          <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.12] mb-8">
+            Sostenibilità, la nostra linea di indirizzo
+          </h1>
+          <p class="text-lg sm:text-xl text-emerald-50/95 leading-relaxed font-normal mb-6">
+            L’impatto ambientale che la nostra organizzazione ha sul territorio in cui operiamo ci ha sempre stimolati a essere particolarmente attenti alla tutela e alla salvaguardia delle aree soggette alle nostre attività produttive. Crediamo da sempre nella possibilità di convergenza tra gli interessi di una <strong class="text-white font-semibold">sana attività mineraria</strong> e quelli di una <strong class="text-white font-semibold">seria tutela dell’ambiente</strong>.
+          </p>
+          <div class="my-8 p-5 sm:p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-brand-mint/40 shadow-lg">
+            <p class="font-display text-xl sm:text-2xl font-bold text-brand-mint tracking-tight">
+              “Ci abbiamo creduto a tal punto da farla diventare per noi una sfida!”
+            </p>
+          </div>
+          <p class="text-base sm:text-lg text-emerald-100/90 leading-relaxed mb-10 max-w-3xl mx-auto">
+            In qualità di fornitori di materie prime naturali, vogliamo mostrare come si possa trasformare la sempre crescente pressione sui sistemi naturali in tutto il mondo in una risorsa per la nostra cara terra, contribuendo a restituire ad essa la sua biodiversità attraverso la nostra attività.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="#pilastri" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-brand-lime hover:bg-[#529627] text-white font-display font-bold text-base shadow-xl shadow-black/20 transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+              </svg>
+              I 5 Pilastri
+            </a>
+            <a href="#documenti-esg" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white font-semibold text-base transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              Report ESG
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Sezione STRATEGIA (MISSION, VISION, ecc.) -->
+    <section id="strategia" class="py-20 md:py-28 bg-[var(--surface-light)]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-up">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-lime">Identità &amp; Valori</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-brand-teal mt-2">
+            Nell’ottica della sostenibilità
+          </h2>
+          <p class="text-slate-600 mt-4 text-base sm:text-lg">
+            I tre cardini strategici che guidano le nostre scelte industriali, tecnologiche e ambientali in Italia e in Europa.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <article class="bento-card bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm flex flex-col reveal-up">
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-20 h-20 rounded-2xl bg-emerald-50/80 p-2.5 flex items-center justify-center border border-emerald-100">
+                <img src="img/icon-mission.jpg" alt="Icona Mission" width="80" height="80" class="w-full h-full object-contain rounded-xl" loading="lazy">
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-primary/10 text-brand-primary">01 / Strategia</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-brand-teal mb-2">Mission</h3>
+            <p class="font-display font-bold text-slate-900 text-base leading-snug mb-4 pb-4 border-b border-slate-100">
+              Promuovere l’avanzamento tecnologico attraverso una gestione responsabile delle risorse
+            </p>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed flex-grow">
+              La nostra mission è generare valore per tutti i nostri stakeholder, inclusi azionisti, clienti, forza lavoro e aziende che serviamo. Il nostro obiettivo è una crescita sostenibile duratura, l’avanzamento tecnologico e la cura per l’ambiente.
+            </p>
+          </article>
+
+          <article class="bento-card bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm flex flex-col reveal-up" style="transition-delay: 100ms;">
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-20 h-20 rounded-2xl bg-emerald-50/80 p-2.5 flex items-center justify-center border border-emerald-100">
+                <img src="img/icon-vision.png" alt="Icona Vision" width="80" height="80" class="w-full h-full object-contain rounded-xl" loading="lazy">
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-primary/10 text-brand-primary">02 / Orizzonte</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-brand-teal mb-2">Vision</h3>
+            <p class="font-display font-bold text-slate-900 text-base leading-snug mb-4 pb-4 border-b border-slate-100">
+              Essere leader nell’estrazione, nella lavorazione e nel recupero e valorizzazione dei materiali
+            </p>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed flex-grow">
+              Vogliamo essere un punto di riferimento e di guida a livello italiano ed europeo nell’estrazione, nella lavorazione e nel recupero delle materie prime, valorizzando i nostri giacimenti e il nostro know-how.
+            </p>
+          </article>
+
+          <article class="bento-card bg-gradient-to-br from-brand-dark to-brand-primary text-white rounded-3xl p-8 shadow-lg flex flex-col reveal-up" style="transition-delay: 200ms;">
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-20 h-20 rounded-2xl bg-white p-2.5 flex items-center justify-center shadow-md">
+                <img src="img/icon-purpose.png" alt="Icona Purpose" width="80" height="80" class="w-full h-full object-contain rounded-xl" loading="lazy">
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-white/15 text-brand-mint">03 / Scopo</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-white mb-2">Purpose</h3>
+            <p class="font-display font-bold text-brand-mint text-lg leading-snug mb-4 pb-4 border-b border-white/15">
+              Estrarre per un domani migliore!
+            </p>
+            <p class="text-emerald-50/90 text-sm sm:text-base leading-relaxed flex-grow">
+              Puntiamo a creare valore duraturo, guidare la crescita, proteggere l’ambiente e migliorare il benessere delle comunità attraverso una gestione responsabile delle risorse.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<!-- Sezione i 5 PILASTRI -->
+    <section id="pilastri" class="pillars-section py-20 md:py-28 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-14 reveal-up">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-mint">I 5 Pilastri ESG</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-2 leading-tight">
+            Il nostro impegno,<br>la nostra linea di indirizzo
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div class="group bg-white/10 hover:bg-white/[0.18] backdrop-blur-md border border-white/20 hover:border-brand-mint rounded-3xl p-6 text-center transition-all duration-300 hover:-translate-y-2 reveal-up">
+            <div class="w-24 h-24 mx-auto mb-5 rounded-2xl bg-white/10 p-3 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <img src="img/ambiente.png" alt="Tutela dell'ambiente" width="96" height="96" class="w-full h-full object-contain" loading="lazy">
+            </div>
+            <h3 class="font-display text-base font-bold uppercase tracking-wide text-white group-hover:text-brand-mint transition-colors">Tutela<br>dell’ambiente</h3>
+          </div>
+
+          <div class="group bg-white/10 hover:bg-white/[0.18] backdrop-blur-md border border-white/20 hover:border-brand-mint rounded-3xl p-6 text-center transition-all duration-300 hover:-translate-y-2 reveal-up" style="transition-delay: 80ms;">
+            <div class="w-24 h-24 mx-auto mb-5 rounded-2xl bg-white/10 p-3 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <img src="img/business.png" alt="Integrità nel business" width="96" height="96" class="w-full h-full object-contain" loading="lazy">
+            </div>
+            <h3 class="font-display text-base font-bold uppercase tracking-wide text-white group-hover:text-brand-mint transition-colors">Integrità<br>nel business</h3>
+          </div>
+
+          <div class="group bg-white/10 hover:bg-white/[0.18] backdrop-blur-md border border-white/20 hover:border-brand-mint rounded-3xl p-6 text-center transition-all duration-300 hover:-translate-y-2 reveal-up" style="transition-delay: 160ms;">
+            <div class="w-24 h-24 mx-auto mb-5 rounded-2xl bg-white/10 p-3 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <img src="img/persone.png" alt="La catena di fornitura" width="96" height="96" class="w-full h-full object-contain" loading="lazy">
+            </div>
+            <h3 class="font-display text-base font-bold uppercase tracking-wide text-white group-hover:text-brand-mint transition-colors">La catena<br>di fornitura</h3>
+          </div>
+
+          <div class="group bg-white/10 hover:bg-white/[0.18] backdrop-blur-md border border-white/20 hover:border-brand-mint rounded-3xl p-6 text-center transition-all duration-300 hover:-translate-y-2 reveal-up" style="transition-delay: 240ms;">
+            <div class="w-24 h-24 mx-auto mb-5 rounded-2xl bg-white/10 p-3 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <img src="img/sociale.png" alt="Le nostre persone" width="96" height="96" class="w-full h-full object-contain" loading="lazy">
+            </div>
+            <h3 class="font-display text-base font-bold uppercase tracking-wide text-white group-hover:text-brand-mint transition-colors">Le nostre<br>persone</h3>
+          </div>
+
+          <div class="group sm:col-span-2 lg:col-span-1 bg-white/10 hover:bg-white/[0.18] backdrop-blur-md border border-white/20 hover:border-brand-mint rounded-3xl p-6 text-center transition-all duration-300 hover:-translate-y-2 reveal-up" style="transition-delay: 320ms;">
+            <div class="w-24 h-24 mx-auto mb-5 rounded-2xl bg-white/10 p-3 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <img src="img/Comunita-MI.png" alt="Impegno sociale" width="96" height="96" class="w-full h-full object-contain" loading="lazy">
+            </div>
+            <h3 class="font-display text-base font-bold uppercase tracking-wide text-white group-hover:text-brand-mint transition-colors">Impegno<br>sociale</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Sezione SUSTAINABLE DEVELOPMENT GOALS -->
+    <section id="sdgs" class="py-20 md:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end mb-14 reveal-up">
+          <div class="lg:col-span-7">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-lime">Agenda 2030 ONU</span>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-brand-teal mt-2">
+              Sustainable Development Goals
+            </h2>
+          </div>
+          <div class="lg:col-span-5 flex flex-wrap gap-2 lg:justify-end">
+            <button type="button" data-sdg-filter="all" class="sdg-filter-btn active px-4 py-2 rounded-full text-xs font-bold bg-brand-primary text-white transition-all">Tutti gli 8 SDGs</button>
+            <button type="button" data-sdg-filter="ambiente" class="sdg-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-brand-primary/10 transition-all">Ambiente &amp; Clima</button>
+            <button type="button" data-sdg-filter="sociale" class="sdg-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-brand-primary/10 transition-all">Persone &amp; Economia</button>
+          </div>
+        </div>
+
+        <div class="bg-[var(--surface-light)] rounded-3xl p-6 sm:p-8 border border-slate-200/70 mb-12 space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed reveal-up">
+          <p>
+            Per confermare l’impegno nella promozione di un modello di business che integri la responsabilità economica, sociale ed ambientale, abbiamo identificato gli Obiettivi di Sviluppo Sostenibile – SDGs più significativi.
+          </p>
+        </div>
+
+        <div id="sdg-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div data-sdg-cat="ambiente" class="sdg-card bento-card bg-white rounded-3xl p-6 border border-slate-200/90 flex flex-col items-start">
+            <img src="img/SDG-icon-IT-RGB-07.png" alt="SDG 7" width="96" height="96" class="w-24 h-24 rounded-2xl shadow-sm mb-5 object-cover" loading="lazy">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600 mb-1">Obiettivo 07</span>
+            <p class="text-slate-700 text-sm leading-relaxed">Garantire a tutti l’accesso a servizi energetici economici, affidabili, sostenibili e moderni.</p>
+          </div>
+          <div data-sdg-cat="sociale" class="sdg-card bento-card bg-white rounded-3xl p-6 border border-slate-200/90 flex flex-col items-start">
+            <img src="img/SDG-icon-IT-RGB-08.png" alt="SDG 8" width="96" height="96" class="w-24 h-24 rounded-2xl shadow-sm mb-5 object-cover" loading="lazy">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-rose-800 mb-1">Obiettivo 08</span>
+            <p class="text-slate-700 text-sm leading-relaxed">Promuovere una crescita economica inclusiva, sostenuta e sostenibile, occupazione piena e lavoro dignitoso.</p>
+          </div>
+          <div data-sdg-cat="sociale" class="sdg-card bento-card bg-white rounded-3xl p-6 border border-slate-200/90 flex flex-col items-start">
+            <img src="img/SDG-icon-IT-RGB-09.png" alt="SDG 9" width="96" height="96" class="w-24 h-24 rounded-2xl shadow-sm mb-5 object-cover" loading="lazy">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-orange-600 mb-1">Obiettivo 09</span>
+            <p class="text-slate-700 text-sm leading-relaxed">Costruire infrastrutture resilienti, promuovere l'industrializzazione sostenibile e favorire l'innovazione.</p>
+          </div>
+          <div data-sdg-cat="sociale" class="sdg-card bento-card bg-white rounded-3xl p-6 border border-slate-200/90 flex flex-col items-start">
+            <img src="img/SDG-icon-IT-RGB-10.png" alt="SDG 10" width="96" height="96" class="w-24 h-24 rounded-2xl shadow-sm mb-5 object-cover" loading="lazy">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-600 mb-1">Obiettivo 10</span>
+            <p class="text-slate-700 text-sm leading-relaxed">Ridurre le diseguaglianze economiche dentro e fuori dai confini nazionali.</p>
+          </div>
+          <div data-sdg-cat="ambiente" class="sdg-card bento-card bg-white rounded-3xl p-6 border border-slate-200/90 flex flex-col items-start">
+            <img src="img/SDG-icon-IT-RGB-12.png" alt="SDG 12" width="96" height="96" class="w-24 h-24 rounded-2xl shadow-sm mb-5 object-cover" loading="lazy">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700 mb-1">Obiettivo 12</span>
+            <p class="text-slate-700 text-sm leading-relaxed">Garantire modelli sostenibili di produzione e di consumo.</p>
+          </div>
+          <div data-sdg-cat="ambiente" class="sdg-card bento-card bg-white rounded-3xl p-6 border border-slate-200/90 flex flex-col items-start">
+            <img src="img/SDG-icon-IT-RGB-13.png" alt="SDG 13" width="96" height="96" class="w-24 h-24 rounded-2xl shadow-sm mb-5 object-cover" loading="lazy">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-800 mb-1">Obiettivo 13</span>
+            <p class="text-slate-700 text-sm leading-relaxed">Adottare misure urgenti per contrastare il cambiamento climatico e i suoi impatti.</p>
+          </div>
+          <div data-sdg-cat="ambiente" class="sdg-card bento-card bg-white rounded-3xl p-6 border border-slate-200/90 flex flex-col items-start">
+            <img src="img/Sdg-15.jpg" alt="SDG 15" width="96" height="96" class="w-24 h-24 rounded-2xl shadow-sm mb-5 object-cover" loading="lazy">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-green-600 mb-1">Obiettivo 15</span>
+            <p class="text-slate-700 text-sm leading-relaxed">Proteggere, ripristinare e favorire un uso sostenibile dell’ecosistema terrestre.</p>
+          </div>
+          <div data-sdg-cat="sociale" class="sdg-card bento-card bg-white rounded-3xl p-6 border border-slate-200/90 flex flex-col items-start">
+            <img src="img/SDG-icon-IT-RGB-16.png" alt="SDG 16" width="96" height="96" class="w-24 h-24 rounded-2xl shadow-sm mb-5 object-cover" loading="lazy">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700 mb-1">Obiettivo 16</span>
+            <p class="text-slate-700 text-sm leading-relaxed">Promuovere società pacifiche e inclusive per lo sviluppo sostenibile.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Sezione TIMELINE PERCORSO -->
+    <section id="percorso" class="py-20 md:py-28 relative text-white" style="background-image: linear-gradient(135deg, rgba(2, 43, 35, 0.78) 0%, rgba(4, 90, 72, 0.74) 100%), url('img/sfondo-timeline.jpg'); background-size: cover; background-position: center;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-16 reveal-up">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-mint">Roadmap &amp; Traguardi</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mt-2">
+            Il nostro percorso nella sostenibilità
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-7 flex flex-col hover:bg-white/15 transition-all reveal-up">
+            <span class="font-display text-3xl font-extrabold text-brand-mint mb-4">2021</span>
+            <p class="text-sm text-emerald-50/95">Redazione 1° Bilancio di Sostenibilità per la capogruppo Minerali Industriali.</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-7 flex flex-col hover:bg-white/15 transition-all reveal-up">
+            <span class="font-display text-3xl font-extrabold text-brand-mint mb-4">2022</span>
+            <p class="text-sm text-emerald-50/95">Istituzione Team ESG, Comitato ESG e 2° Bilancio di Sostenibilità di Gruppo.</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-7 flex flex-col hover:bg-white/15 transition-all reveal-up">
+            <span class="font-display text-3xl font-extrabold text-brand-mint mb-4">2023</span>
+            <p class="text-sm text-emerald-50/95">Adesione UN Global Compact, 3° Bilancio certificato Deloitte e Medaglia d'Oro EcoVadis.</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-7 flex flex-col hover:bg-white/15 transition-all reveal-up">
+            <span class="font-display text-3xl font-extrabold text-brand-mint mb-4">2024</span>
+            <p class="text-sm text-emerald-50/95">Certificazioni LCA/circolarità, 4° Bilancio di Sostenibilità e primo Piano di Sostenibilità.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Sezione RICONOSCIMENTI -->
+    <section id="riconoscimenti" class="py-20 md:py-28 bg-[var(--surface-light)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-[2rem] border-2 border-brand-gold/60 shadow-xl p-8 sm:p-12 reveal-up">
+          <div class="flex flex-col md:flex-row items-center justify-between gap-8 pb-10 border-b border-slate-100">
+            <div class="text-center md:text-left">
+              <div class="inline-flex items-center gap-2 mb-2">
+                <img src="img/decoration.png" alt="" class="w-7 h-6 object-contain">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-[#9e8656]">Eccellenza Certificata</span>
+              </div>
+              <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-dark">
+                I nostri riconoscimenti
+              </h2>
+            </div>
+            <div class="shrink-0 flex items-center gap-4 bg-amber-50/60 px-6 py-4 rounded-2xl border border-brand-gold/40">
+              <img src="img/MINERALI-INDUSTRIALI-SRL-GROUP_EV_Recognition-150x150.png" alt="EcoVadis" width="150" height="150" class="w-20 h-20 object-contain" loading="lazy">
+              <div>
+                <span class="block text-xs font-bold uppercase tracking-wider text-slate-500">Rating EcoVadis</span>
+                <span class="block font-display text-2xl font-extrabold text-brand-primary">78 / 100</span>
+                <span class="block text-xs font-semibold text-slate-700">Medaglia d’Argento Gruppo 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 my-8" role="tablist" aria-label="Filtra riconoscimenti per anno">
+            <button type="button" data-award-year="all" class="award-tab-btn active px-5 py-2.5 rounded-full text-sm font-bold bg-brand-primary text-white shadow-sm transition-all">Tutti gli anni</button>
+            <button type="button" data-award-year="2026" class="award-tab-btn px-5 py-2.5 rounded-full text-sm font-bold bg-slate-100 text-slate-700 hover:bg-brand-primary/10 transition-all">2026</button>
+            <button type="button" data-award-year="2025" class="award-tab-btn px-5 py-2.5 rounded-full text-sm font-bold bg-slate-100 text-slate-700 hover:bg-brand-primary/10 transition-all">2025</button>
+            <button type="button" data-award-year="2024" class="award-tab-btn px-5 py-2.5 rounded-full text-sm font-bold bg-slate-100 text-slate-700 hover:bg-brand-primary/10 transition-all">2024</button>
+            <button type="button" data-award-year="2023" class="award-tab-btn px-5 py-2.5 rounded-full text-sm font-bold bg-slate-100 text-slate-700 hover:bg-brand-primary/10 transition-all">2023</button>
+          </div>
+
+          <div class="space-y-4">
+            <div data-award-block="2026" class="award-year-block p-5 rounded-2xl bg-[var(--surface-light)] border border-slate-200/70">
+              <strong class="text-brand-primary">2026:</strong> Medaglia d’Argento EcoVadis per l’intero Gruppo (78/100).
+            </div>
+            <div data-award-block="2025" class="award-year-block p-5 rounded-2xl bg-[var(--surface-light)] border border-slate-200/70">
+              <strong class="text-brand-primary">2025:</strong> Medaglia d’Argento EcoVadis (75/100), Best Performance Award SDA Bocconi e Premio Deloitte Best Managed Companies.
+            </div>
+            <div data-award-block="2024" class="award-year-block p-5 rounded-2xl bg-[var(--surface-light)] border border-slate-200/70">
+              <strong class="text-brand-primary">2024:</strong> Verallia CSR Supplier Award e Medaglia d’Argento EcoVadis (73/100).
+            </div>
+            <div data-award-block="2023" class="award-year-block p-5 rounded-2xl bg-[var(--surface-light)] border border-slate-200/70">
+              <strong class="text-brand-primary">2023:</strong> Medaglia d’Oro EcoVadis capogruppo, Best Performance Award SDA Bocconi e Campioni della Sostenibilità.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Sezione GOVERNANCE -->
+    <section id="governance" class="py-20 md:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center reveal-up">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-lime">Persone &amp; Azione Quotidiana</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-brand-teal mt-2 mb-3">Team ESG</h2>
+          <p class="font-display text-lg sm:text-xl font-bold text-slate-800 mb-5">Chi è, cosa fa e in cosa crede</p>
+          <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed mb-8">
+            <p>
+              Il Team ESG è il braccio operativo del Comitato ESG, con il compito di integrare gli aspetti di sostenibilità nella strategia aziendale, coinvolgendo di volta in volta colleghi con specifiche conoscenze o attori esterni.
+            </p>
+            <p>
+              Nella quotidianità, il Team ESG si occupa di implementare i seguenti progetti presso ogni sito e stabilimento in Italia.
+            </p>
+          </div>
+
+<!-- Sezione 4 Progetti quotidiani -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
+            <div class="bento-card bg-[var(--surface-light)] rounded-2xl p-4 text-center border border-slate-200/80">
+              <img src="img/icon-carta.jpg" alt="Carta" width="56" height="56" class="w-14 h-14 mx-auto mb-3 rounded-xl object-contain" loading="lazy">
+              <h3 class="font-display text-xs sm:text-sm font-extrabold text-brand-teal uppercase">Riduzione Carta</h3>
+            </div>
+            <div class="bento-card bg-[var(--surface-light)] rounded-2xl p-4 text-center border border-slate-200/80">
+              <img src="img/icon-consumi.jpg" alt="Consumi" width="56" height="56" class="w-14 h-14 mx-auto mb-3 rounded-xl object-contain" loading="lazy">
+              <h3 class="font-display text-xs sm:text-sm font-extrabold text-brand-teal uppercase">Riduzione Consumi</h3>
+            </div>
+            <div class="bento-card bg-[var(--surface-light)] rounded-2xl p-4 text-center border border-slate-200/80">
+              <img src="img/icon-plastica.jpg" alt="Plastica" width="56" height="56" class="w-14 h-14 mx-auto mb-3 rounded-xl object-contain" loading="lazy">
+              <h3 class="font-display text-xs sm:text-sm font-extrabold text-brand-teal uppercase">Riduzione Plastica</h3>
+            </div>
+            <div class="bento-card bg-[var(--surface-light)] rounded-2xl p-4 text-center border border-slate-200/80">
+              <img src="img/icon-sprechi.jpg" alt="Sprechi" width="56" height="56" class="w-14 h-14 mx-auto mb-3 rounded-xl object-contain" loading="lazy">
+              <h3 class="font-display text-xs sm:text-sm font-extrabold text-brand-teal uppercase">Riduzione Sprechi</h3>
+            </div>
+          </div>
+
+<!-- Logo Team ESG -->
+          <div class="max-w-md mx-auto bg-[var(--surface-light)] rounded-3xl p-8 border border-slate-200/80 text-center shadow-sm">
+            <div class="bg-white rounded-2xl p-6 shadow-xs mb-4">
+              <img src="img/Logo-TEAM-ESG-definitivo.jpg" alt="Team ESG" width="280" height="160" class="w-full max-w-[280px] mx-auto h-auto object-contain" loading="lazy">
+            </div>
+            <p class="font-display text-base sm:text-lg font-bold text-brand-dark">Alessia Benatti &amp; Simona Bonincontro</p>
+          </div>
+        </div>
+
+        <hr class="my-16 border-slate-200">
+
+<!-- Blocco ESG 5 colonne -->
+        <div class="reveal-up">
+          <div class="max-w-3xl mx-auto text-center mb-12">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-lime">Governance Strategica</span>
+            <h3 class="font-display text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-teal mt-2 mb-4">Comitato ESG</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              A partire dal 2022, il Team ESG, unitamente a tre membri del Consiglio di Amministrazione, costituisce il Comitato ESG, che si occupa di:
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            <div class="bento-card bg-[var(--surface-light)] rounded-3xl p-6 border border-slate-200/80 text-center flex flex-col items-center justify-center">
+              <img src="img/policy.png" alt="Politiche di Gruppo ESG" width="56" height="56" class="w-14 h-14 mx-auto mb-4 rounded-xl object-contain" loading="lazy">
+              <p class="font-display text-sm sm:text-base font-bold text-brand-dark leading-snug">Definizione, attuazione e monitoraggio delle Politiche di Gruppo in ambito ESG</p>
+            </div>
+            <div class="bento-card bg-[var(--surface-light)] rounded-3xl p-6 border border-slate-200/80 text-center flex flex-col items-center justify-center">
+              <img src="img/identificazione-rischio.png" alt="Identificazione e monitoraggio dei rischi" width="56" height="56" class="w-14 h-14 mx-auto mb-4 rounded-xl object-contain" loading="lazy">
+              <p class="font-display text-sm sm:text-base font-bold text-brand-dark leading-snug">Identificazione e monitoraggio dei rischi</p>
+            </div>
+            <div class="bento-card bg-[var(--surface-light)] rounded-3xl p-6 border border-slate-200/80 text-center flex flex-col items-center justify-center">
+              <img src="img/misurazione.png" alt="Misurazione e reporting" width="56" height="56" class="w-14 h-14 mx-auto mb-4 rounded-xl object-contain" loading="lazy">
+              <p class="font-display text-sm sm:text-base font-bold text-brand-dark leading-snug">Misurazione e reporting</p>
+            </div>
+            <div class="bento-card bg-[var(--surface-light)] rounded-3xl p-6 border border-slate-200/80 text-center flex flex-col items-center justify-center">
+              <img src="img/stakeholder.png" alt="Comunicazione con stakeholder" width="56" height="56" class="w-14 h-14 mx-auto mb-4 rounded-xl object-contain" loading="lazy">
+              <p class="font-display text-sm sm:text-base font-bold text-brand-dark leading-snug">Comunicazione con stakeholder</p>
+            </div>
+            <div class="bento-card sm:col-span-2 lg:col-span-1 bg-[var(--surface-light)] rounded-3xl p-6 border border-slate-200/80 text-center flex flex-col items-center justify-center">
+              <img src="img/formazione.png" alt="Formazione e sensibilizzazione" width="56" height="56" class="w-14 h-14 mx-auto mb-4 rounded-xl object-contain" loading="lazy">
+              <p class="font-display text-sm sm:text-base font-bold text-brand-dark leading-snug">Formazione e sensibilizzazione verso collaboratori interni ed esterni</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Sezione DOWNLOAD -->
+    <section id="documenti-esg" class="py-20 md:py-28 relative text-white" style="background-image: linear-gradient(145deg, rgba(2, 43, 35, 0.78) 0%, rgba(4, 82, 66, 0.74) 100%), url('img/sfondo-documenti.jpg'); background-size: cover; background-position: center;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 reveal-up">
+          <div>
+            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand-mint/20 text-brand-mint text-xs font-bold uppercase tracking-widest mb-3">Archivio Ufficiale PDF</span>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-white">Centro Download Documenti ESG</h2>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-5 py-3.5 shrink-0">
+            <span class="text-xs uppercase tracking-wider text-emerald-200 block">Documenti disponibili</span>
+            <span id="doc-counter" class="font-display text-2xl font-extrabold text-brand-mint">8 Pubblicazioni</span>
+          </div>
+        </div>
+
+<!-- Sezione Filtri e Ricerca -->
+        <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-4 sm:p-5 mb-10 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 reveal-up">
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtra documenti ESG per tipologia">
+            <button type="button" data-doc-filter="all" class="doc-filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-lime text-white shadow-md transition-all">Tutti i documenti (8)</button>
+            <button type="button" data-doc-filter="piano" class="doc-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white/10 text-white hover:bg-white/20 transition-all">Piani di Sostenibilità (2)</button>
+            <button type="button" data-doc-filter="bilancio" class="doc-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white/10 text-white hover:bg-white/20 transition-all">Bilanci di Sostenibilità (6)</button>
+          </div>
+
+          <div class="relative w-full md:w-72">
+            <input id="doc-search-input" type="search" placeholder="Cerca per anno (es. 2026, 2025)..." aria-label="Cerca documento ESG per anno o titolo" class="w-full px-4 py-2.5 rounded-xl bg-white/15 border border-white/25 text-white placeholder-emerald-200/70 text-sm focus:outline-none focus:ring-2 focus:ring-brand-mint focus:bg-white/20 transition-all">
+          </div>
+        </div>
+
+        <div id="documents-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+        <div id="no-docs-message" class="hidden text-center py-14 bg-white/5 rounded-3xl border border-white/15 mt-6">
+          <p class="font-display text-xl font-bold text-white mb-2">Nessun documento trovato</p>
+          <p class="text-emerald-200 text-sm mb-5">Prova a modificare i criteri di ricerca o reimposta i filtri.</p>
+          <button type="button" id="reset-docs-btn" class="px-5 py-2.5 rounded-xl bg-brand-lime text-white font-bold text-sm hover:bg-[#529627] transition-colors">Mostra tutti i documenti</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-24 bg-[var(--surface-light)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-[2rem] border border-slate-200/90 shadow-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center reveal-up">
+          <div class="lg:col-span-8 p-8 sm:p-12">
+            <div class="flex items-center gap-4 mb-6">
+              <img src="img/we-support.png" alt="We Support" width="160" height="80" class="h-20 w-auto object-contain" loading="lazy">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-primary block">Impegno Internazionale</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-brand-dark">United Nations Global Compact</h2>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-4 h-full">
+            <img src="img/img-support-mobile.jpg" alt="Support" width="400" height="288" class="w-full h-72 lg:h-full object-cover" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<!-- Sezione FOOTER -->
+  <footer class="bg-brand-dark text-emerald-100/85 pt-16 pb-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <div class="md:col-span-7 space-y-3 text-sm leading-relaxed">
+          <div class="flex items-center gap-3 mb-4">
+            <img src="img/logo_senza_naming.png" alt="Minerali Industriali" class="h-11 w-auto brightness-0 invert" onerror="this.src='https://placehold.co/80x80/046753/ffffff?text=MI'">
+            <span class="font-display text-lg font-extrabold text-white tracking-tight">Minerali Industriali S.r.l.</span>
+          </div>
+          <p>Sede Legale e Amministrativa: Piazza Martiri della Libertà, 4 - 28100 Novara - ITALIA</p>
+          <p>Cod.Fisc. e Part. Iva n. 01661310035 - C.C.I.A.A. Monte Rosa Laghi Alto Piemonte: Registro Imprese n. 01661310035 REA n. NO – 190542</p>
+          <p>Capitale sociale di euro 26.844.177,00 i.v. - durata al 31.12.2050</p>
+        </div>
+
+        <div class="md:col-span-5 md:text-right space-y-3 text-sm">
+          <h3 class="font-display text-base font-bold text-white uppercase tracking-wider mb-3">Contatti &amp; Canali Ufficiali</h3>
+          <p>Tel: <a href="tel:+390321377600" class="text-white hover:text-brand-mint transition-colors">+39 0321 377600</a> &bull; Fax: +39 0321 391874</p>
+          <p>PEC: <a href="mailto:mineraliindustriali@pec.it" class="text-brand-mint hover:underline">mineraliindustriali@pec.it</a></p>
+          <p>Email: <a href="mailto:info@minerali.com" class="text-brand-mint hover:underline">info@minerali.com</a></p>
+
+          <div class="flex items-center md:justify-end gap-3 pt-3">
+            <a href="https://www.youtube.com/MineraliIndustriali" target="_blank" rel="noopener" aria-label="Canale YouTube Minerali Industriali" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors">
+              <svg class="w-4 h-4 text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              YouTube
+            </a>
+            <a href="https://it.linkedin.com/company/minerali-industriali-s.r.l." target="_blank" rel="noopener" aria-label="Pagina LinkedIn Minerali Industriali" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors">
+              <svg class="w-4 h-4 text-sky-400" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+
+<!-- Link Legali -->
+      <div class="pt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-bold uppercase tracking-wider text-emerald-200/80">
+        <a href="https://www.mineraliindustriali.it/wp-content/uploads/2018/05/INFORMATIVA-PRIVACY-MI.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Privacy Policy</a>
+        <span class="text-white/20">|</span>
+        <a href="https://www.mineraliindustriali.it/cookie-policy/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Cookie Policy</a>
+        <span class="text-white/20">|</span>
+        <a href="https://www.mineraliindustriali.it/business-contact-privacy-policy/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Business Contact Policy</a>
+        <span class="text-white/20">|</span>
+        <a href="https://www.mineraliindustriali.it/contatti/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Contatti</a>
+        <span class="text-white/20">|</span>
+        <a href="https://www.mineraliindustriali.it/dichiarazione-accessibilita/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Dichiarazione di Accessibilità</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-brand-dark text-white border border-brand-mint/40 shadow-2xl">
+      <span class="w-7 h-7 rounded-full bg-brand-lime/25 text-brand-mint flex items-center justify-center shrink-0">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </span>
+      <span id="toast-message" class="text-sm font-semibold">Operazione completata</span>
+    </div>
+  </div>
+
+  <script src="script/script.js" defer></script>
+</body>
+</html>
