@@ -30,6 +30,9 @@ La parte conclusiva dell’elaborato documenta le verifiche di compatibilità tr
 - Architettura con cartelle separate per stili locali (`css/`), logica (`script/`), immagini (`img/`) e documenti (`pdf/`).
 - Interfaccia interattiva con filtri, ricerca e menu mobile gestiti tramite JavaScript.
 
+## Pubblicazione
+•	Portale web pubblicato: https://ultraviolet74.github.io/UniPegaso_PW17/index.html
+
 ## Struttura dei file
 
 ```text
