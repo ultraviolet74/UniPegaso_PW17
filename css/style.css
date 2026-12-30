@@ -1,5 +1,3 @@
-/* Sheet style CSS3 - MINERALI INDUSTRIALI ESG */
-
 :root {
   --surface-light: #f6f8f7;
   --glass-bg: rgba(255, 255, 255, 0.85);
@@ -54,12 +52,6 @@ h1, h2, h3, h4, .font-display {
   background-position: center;
   background-attachment: scroll;
   background-repeat: no-repeat;
-}
-
-@media (max-width: 768px) {
-  .pillars-section {
-    background-attachment: scroll;
-  }
 }
 
 .btn-download-esg {
